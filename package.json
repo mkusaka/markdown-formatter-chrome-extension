@@ -11,10 +11,10 @@
     "package": "rm -f pacakge.zip && yarn build && zip -r package.zip . -x '.git/**' './node_modules/**' 'yarn*' '*.ts' '.idea/**' 'tsconfig.json' 'package.json' '.gitignore'"
   },
   "devDependencies": {
-    "@types/chrome": "^0.1.0",
-    "@types/prettier": "^3.0.0",
-    "typescript": "^7.0.0",
-    "vite": "^8.0.0"
+    "@types/chrome": "0.1.37",
+    "@types/prettier": "3.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.1.7"
   },
   "dependencies": {
     "prettier": "^3.0.0"
